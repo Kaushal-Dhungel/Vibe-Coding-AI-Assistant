@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator" aria-label="Calculator">
+    <section class="calculator__display" aria-live="polite" aria-atomic="true">
+      <div id="previous-operand" class="calculator__previous-operand" data-display="previous"></div>
+      <div id="current-operand" class="calculator__current-operand" data-display="current">0</div>
+    </section>
+
+    <section class="calculator__buttons" aria-label="Calculator buttons">
+      <button type="button" class="calculator__button calculator__button--action" data-action="clear-entry" aria-label="Clear entry">CE</button>
+      <button type="button" class="calculator__button calculator__button--action" data-action="all-clear" aria-label="All clear">AC</button>
+      <button type="button" class="calculator__button calculator__button--action" data-action="delete-last-digit" aria-label="Delete last digit">DEL</button>
+      <button type="button" class="calculator__button calculator__button--operator" data-action="divide" data-operand="/" aria-label="Divide">÷</button>
+
+      <button type="button" class="calculator__button" data-operand="7">7</button>
+      <button type="button" class="calculator__button" data-operand="8">8</button>
+      <button type="button" class="calculator__button" data-operand="9">9</button>
+      <button type="button" class="calculator__button calculator__button--operator" data-action="multiply" data-operand="*" aria-label="Multiply">×</button>
+
+      <button type="button" class="calculator__button" data-operand="4">4</button>
+      <button type="button" class="calculator__button" data-operand="5">5</button>
+      <button type="button" class="calculator__button" data-operand="6">6</button>
+      <button type="button" class="calculator__button calculator__button--operator" data-action="subtract" data-operand="-" aria-label="Subtract">−</button>
+
+      <button type="button" class="calculator__button" data-operand="1">1</button>
+      <button type="button" class="calculator__button" data-operand="2">2</button>
+      <button type="button" class="calculator__button" data-operand="3">3</button>
+      <button type="button" class="calculator__button calculator__button--operator" data-action="add" data-operand="+" aria-label="Add">+</button>
+
+      <button type="button" class="calculator__button calculator__button--wide" data-operand="0">0</button>
+      <button type="button" class="calculator__button" data-operand=".">.</button>
+      <button type="button" class="calculator__button calculator__button--equals" data-action="equals" aria-label="Equals">=</button>
+    </section>
+  </main>
+</body>
+</html>
